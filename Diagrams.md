@@ -1,7 +1,7 @@
 ## Entity Relationship Model
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/14027642-fed9-47c2-b6b3-c1481e5e8c5c" 
+  <img src="https://github.com/user-attachments/assets/4213f0ca-1e4f-4d74-a783-6fba27b0be5b" 
        alt="Class Diagram" 
        width="800"/>
 </div>
