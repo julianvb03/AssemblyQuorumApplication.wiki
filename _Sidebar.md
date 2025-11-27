@@ -2,4 +2,5 @@
 - [**Home**](https://github.com/julianvb03/AssemblyQuorumApplication/wiki)
 
 ## Documentation
-- [Diagrams](https://github.com/julianvb03/FitBoost/wiki/Programming-Style-Guide)
+- [Diagrams](https://github.com/julianvb03/RepresAplication/wiki/Diagrams)
+- [Domain Rules](#)
