@@ -3,4 +3,4 @@
 
 ## Documentation
 - [Diagrams](https://github.com/julianvb03/RepresAplication/wiki/Diagrams)
-- [Domain Rules](#)
+- [Domain Rules](https://github.com/julianvb03/RepresAplication/wiki/Domain-Description)
